@@ -1,31 +1,31 @@
 {
   "horizon": "5g",
   "horizon_days": 25,
-  "train_date": "2026-11-22 06:01",
+  "train_date": "2026-11-29 06:45",
   "train_size": 543,
   "test_size": 136,
-  "accuracy": 0.39705882352941174,
+  "accuracy": 0.38235294117647056,
   "feature_count": 17,
   "top_features": [
     {
       "name": "SMA50",
-      "importance": 0.13464047550676211
+      "importance": 0.1288608444471575
     },
     {
       "name": "ATR",
-      "importance": 0.10040510473141677
+      "importance": 0.10035705187252748
     },
     {
       "name": "SMA20",
-      "importance": 0.09557827065891314
+      "importance": 0.09973907934719153
     },
     {
       "name": "SMA20_vs_SMA50",
-      "importance": 0.07776725524557208
+      "importance": 0.0789196522713268
     },
     {
       "name": "BB_width",
-      "importance": 0.0675731860968594
+      "importance": 0.06567910699670865
     }
   ],
   "model_type": "RandomForest_REAL_LEARNING",

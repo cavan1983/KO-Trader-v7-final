@@ -1,31 +1,31 @@
 {
   "horizon": "1s",
   "horizon_days": 1,
-  "train_date": "2026-11-22 06:01",
+  "train_date": "2026-11-29 06:45",
   "train_size": 562,
   "test_size": 141,
-  "accuracy": 0.48226950354609927,
+  "accuracy": 0.5957446808510638,
   "feature_count": 17,
   "top_features": [
     {
       "name": "Vol_ratio",
-      "importance": 0.0806973490211163
+      "importance": 0.07554037906336597
     },
     {
       "name": "ATR",
-      "importance": 0.07388777736709401
+      "importance": 0.06686478876535039
     },
     {
       "name": "BB_width",
-      "importance": 0.06908947620919763
+      "importance": 0.06683224641352009
     },
     {
-      "name": "RSI",
-      "importance": 0.06295545133560952
+      "name": "RET_20",
+      "importance": 0.06457098676360441
     },
     {
-      "name": "RET_1",
-      "importance": 0.061936379718825624
+      "name": "RET_5",
+      "importance": 0.06345834875043231
     }
   ],
   "model_type": "RandomForest_REAL_LEARNING",
