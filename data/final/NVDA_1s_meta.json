@@ -1,7 +1,7 @@
 {
   "horizon": "1s",
   "horizon_days": 1,
-  "train_date": "2026-11-29 06:45",
+  "train_date": "2026-11-29 06:56",
   "train_size": 562,
   "test_size": 141,
   "accuracy": 0.5957446808510638,
