@@ -1,11 +1,11 @@
 {
-  "train_date": "2026-12-13 13:31:34",
-  "baku_time": "13.12.2026 13:31",
+  "train_date": "2026-12-20 04:19:31",
+  "baku_time": "20.12.2026 04:19",
   "horizons_trained": 4,
   "results": [
     {
       "horizon": "1s",
-      "accuracy": 0.6312056737588653,
+      "accuracy": 0.6950354609929078,
       "model_path": "data/final/NVDA_1s.pkl"
     },
     {
@@ -15,12 +15,12 @@
     },
     {
       "horizon": "3g",
-      "accuracy": 0.21739130434782608,
+      "accuracy": 0.17391304347826086,
       "model_path": "data/final/NVDA_3g.pkl"
     },
     {
       "horizon": "5g",
-      "accuracy": 0.2867647058823529,
+      "accuracy": 0.2647058823529412,
       "model_path": "data/final/NVDA_5g.pkl"
     }
   ],
